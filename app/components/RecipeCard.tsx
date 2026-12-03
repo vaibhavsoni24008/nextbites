@@ -3,7 +3,11 @@ import type { Recipe } from "../data/recipes";
 
 export default function RecipeCard({ recipe }: { recipe: Recipe }) {
   return (
-    <Link href={`/recipe/${recipe.id}`} className="card">
+    <Link
+      href={`/recipe/${recipe.id}`}
+      className="card"
+      aria-label={`View ${recipe.title} recipe`}
+    >
       <div className="card-art" aria-hidden="true">
         {recipe.emoji}
       </div>
