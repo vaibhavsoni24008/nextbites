@@ -38,20 +38,20 @@ export default async function RecipePage({
         </header>
 
         <div className="detail-sections">
-          <section className="detail-section">
-            <h2>Ingredients</h2>
+          <section className="detail-section" aria-labelledby="ingredients-heading">
+            <h2 id="ingredients-heading">Ingredients</h2>
             <ul className="detail-list">
-              {recipe.ingredients.map((item) => (
-                <li key={item}>{item}</li>
+              {recipe.ingredients.map((item, index) => (
+                <li key={`${recipe.id}-ingredient-${index}`}>{item}</li>
               ))}
             </ul>
           </section>
 
-          <section className="detail-section">
-            <h2>Steps</h2>
+          <section className="detail-section" aria-labelledby="steps-heading">
+            <h2 id="steps-heading">Steps</h2>
             <ol className="detail-list">
-              {recipe.steps.map((step) => (
-                <li key={step}>{step}</li>
+              {recipe.steps.map((step, index) => (
+                <li key={`${recipe.id}-step-${index}`}>{step}</li>
               ))}
             </ol>
           </section>
