@@ -15,7 +15,7 @@ export default async function RecipePage({
   const recipe = getRecipe(id);
 
   if (!recipe) {
-    notFound();
+    return notFound();
   }
 
   return (
